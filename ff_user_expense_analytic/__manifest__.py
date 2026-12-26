@@ -1,6 +1,6 @@
 {
     'name': 'User Expense Analytic Accounts',
-    'version': '20.0.1.0.0',
+    'version': '20.0.1.0.1',
     'category': 'Accounting/Accounting',
     'summary': 'Allocate expense lines to the creator or employee analytic account',
     'author': 'FlousFlow',
